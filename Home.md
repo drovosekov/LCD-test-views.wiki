@@ -7,3 +7,4 @@ Refs:
 3. [Генератор символов для LCD дисплеев](https://focma.com/symgen/)
 4. [LCD Custom Character Generator](https://maxpromer.github.io/LCD-Character-Creator/)
 5. [Работаем с LCD на базе HD44780 без библиотек](https://eax.me/hd44780-protocol/)
+6. [Fork for arduino LiquidCrystal for russian letters support (копия оригинаной библиотеки LiquidCrystal из ArduinoIDE для поддержки русского языка)](https://github.com/mk90/LiquidCrystalRus)
