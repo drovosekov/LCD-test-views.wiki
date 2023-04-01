@@ -12,4 +12,4 @@ Refs:
 8. [Custom Character Generation on 16x2 char lcd](https://www.circuitvalley.com/2012/02/lcd-custom-character-hd44780-16x2.html)
 9. [Знакосинтезирующие ЖК-модули 1602A-1 и WH1602B. Краткое описание](http://kmpu.ru/other/zhki_osnovnye-modeli_1/index.html)
 
-![i2c](../img/dox/arduino_i2c_lcd.jpg)
+![i2c](https://github.com/drovosekov/LCD-test-views/blob/master/img/dox/arduino_i2c_lcd.jpg)
